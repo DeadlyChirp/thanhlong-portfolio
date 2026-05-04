@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "title": "Thanh Long Tang — Product Designer",
+    "description": "Product designer based in Paris. I research, design, and ship end-to-end — from idea to deployed product."
+  },
+  "nav": {
+    "work": "Work",
+    "about": "About",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "hero": {
+    "available": "Available for work",
+    "lineOne": "Designer",
+    "lineTwo": "who codes",
+    "tagline": "Product designer based in Paris. I build the tools I wish existed.",
+    "scroll": "Scroll"
+  },
+  "selectedWork": {
+    "kicker": "Selected work",
+    "title": "Things I've built",
+    "viewAll": "View all projects",
+    "viewCase": "View case"
+  },
+  "about": {
+    "kicker": "About",
+    "title": "End-to-end product designer.",
+    "body": "Born and raised in Vietnam, based in Paris. I work the full loop — research, design, prototype, code, ship. I built ProspectIQ to compress weeks of sales prospection into minutes. I built PDFForge because I didn't trust the alternatives with my data. If you have an idea that needs both design taste and technical execution, that's where I'm useful.",
+    "languages": "Languages",
+    "languagesValue": "French · English · Vietnamese",
+    "based": "Based in",
+    "basedValue": "Paris, France",
+    "stack": "Stack",
+    "stackValue": "Figma · Next.js · TypeScript · Tailwind · Cloudflare",
+    "cta": "Read full story"
+  },
+  "contact": {
+    "kicker": "Get in touch",
+    "title": "Let's build something.",
+    "subtitle": "Currently open to product design roles and selected freelance work.",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "back": "Back to top"
+  },
+  "marquee": {
+    "phrases": [
+      "Product Design",
+      "UX Research",
+      "Design Systems",
+      "Frontend Development",
+      "AI Products",
+      "End-to-end"
+    ]
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "builtWith": "Built with Next.js + Framer Motion. Hand-crafted in Paris."
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "title": "Thanh Long Tang — Product Designer",
+    "description": "Product designer basé à Paris. Je conçois, code et livre des produits de bout en bout — de l'idée au déploiement."
+  },
+  "nav": {
+    "work": "Projets",
+    "about": "À propos",
+    "contact": "Contact",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "hero": {
+    "available": "Disponible pour de nouveaux projets",
+    "lineOne": "Designer",
+    "lineTwo": "qui code",
+    "tagline": "Product designer basé à Paris. Je construis les outils que j'aurais aimé trouver.",
+    "scroll": "Défiler"
+  },
+  "selectedWork": {
+    "kicker": "Sélection",
+    "title": "Ce que j'ai construit",
+    "viewAll": "Voir tous les projets",
+    "viewCase": "Voir le projet"
+  },
+  "about": {
+    "kicker": "À propos",
+    "title": "Product designer de bout en bout.",
+    "body": "Né et élevé au Vietnam, basé à Paris. Je travaille la boucle complète — recherche, design, prototypage, code, livraison. J'ai construit ProspectIQ pour compresser des semaines de prospection commerciale en quelques minutes. J'ai construit PDFForge parce que je ne faisais pas confiance aux alternatives avec mes données. Si vous avez une idée qui demande à la fois du goût en design et de l'exécution technique, c'est là que je suis utile.",
+    "languages": "Langues",
+    "languagesValue": "Français · Anglais · Vietnamien",
+    "based": "Basé à",
+    "basedValue": "Paris, France",
+    "stack": "Stack",
+    "stackValue": "Figma · Next.js · TypeScript · Tailwind · Cloudflare",
+    "cta": "Lire l'histoire complète"
+  },
+  "contact": {
+    "kicker": "Contact",
+    "title": "Construisons quelque chose.",
+    "subtitle": "Actuellement ouvert à des postes de product designer et à du freelance sélectif.",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "back": "Retour en haut"
+  },
+  "marquee": {
+    "phrases": [
+      "Product Design",
+      "Recherche UX",
+      "Design Systems",
+      "Développement Frontend",
+      "Produits IA",
+      "Bout en bout"
+    ]
+  },
+  "footer": {
+    "rights": "Tous droits réservés.",
+    "builtWith": "Construit avec Next.js + Framer Motion. Fait main à Paris."
+  }
+}
